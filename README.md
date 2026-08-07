@@ -50,6 +50,3 @@ I wanted to understand what actually predicts customer churn in a financial serv
 - `Bank_Churn_Prediction.ipynb` — full notebook (EDA → preprocessing → modeling → results)
 - `BankChurners.csv` — dataset
 - `feature_importance.png`, `roc_curve.png`, `confusion_matrices.png` — key result visuals
-
-# Links
-- LinkedIn post: 
